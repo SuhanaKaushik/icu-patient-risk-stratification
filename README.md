@@ -86,31 +86,6 @@ Real-time ICU risk prediction system
 Integration with hospital data pipelines
 Explainable AI for clinical adoption
 Deployment as a decision-support system
-🚀 How to Run
-
-# Clone the repository
-git clone https://github.com/your-username/ICU-Patient-Risk-Stratification.git
-
-# Navigate into the directory
-cd ICU-Patient-Risk-Stratification
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Launch Jupyter Notebook
-jupyter notebook ICU_Risk_Stratisfaction_.ipynb
-
-ICU-Patient-Risk-Stratification/
-│
-├── data/
-│   ├── training_v2.csv
-│   └── WiDS Datathon 2020 Dictionary.csv
-│
-├── notebooks/
-│   └── ICU_Risk_Stratisfaction_.ipynb
-│
-├── requirements.txt
-└── README.md
 
 👤 Author
 
